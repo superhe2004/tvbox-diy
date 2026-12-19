@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T07:24:39.749Z",
+  "checkedAt": "2026-12-19T07:05:54.534Z",
   "stats": {
     "total": 53,
     "ok": 23,
@@ -11,7 +11,7 @@
       "url": "https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
       "ok": true,
       "status": 206,
-      "ms": 56,
+      "ms": 64,
       "error": null,
       "permanent": false,
       "failCount": 0
@@ -21,7 +21,7 @@
       "url": "http://tjf1100.serv00.net/",
       "ok": true,
       "status": 206,
-      "ms": 2016,
+      "ms": 3074,
       "error": null,
       "permanent": false,
       "failCount": 0
@@ -31,7 +31,7 @@
       "url": "https://www.yingm.cc/dm/dm.json",
       "ok": true,
       "status": 206,
-      "ms": 902,
+      "ms": 951,
       "error": null,
       "permanent": false,
       "failCount": 0
@@ -41,7 +41,7 @@
       "url": "http://jiduo.3116598.xyz",
       "ok": true,
       "status": 200,
-      "ms": 1882,
+      "ms": 819,
       "error": null,
       "permanent": false,
       "failCount": 0
@@ -51,7 +51,7 @@
       "url": "https://yydsys.top/duo",
       "ok": true,
       "status": 200,
-      "ms": 1163,
+      "ms": 631,
       "error": null,
       "permanent": false,
       "failCount": 0
@@ -61,7 +61,7 @@
       "url": "http://tvbox.王二小放牛娃.top",
       "ok": true,
       "status": 206,
-      "ms": 2860,
+      "ms": 2048,
       "error": null,
       "permanent": false,
       "failCount": 0
@@ -71,7 +71,7 @@
       "url": "http://hucongrong.web3v.work/风水/fxz/fxz.json",
       "ok": true,
       "status": 206,
-      "ms": 2346,
+      "ms": 2519,
       "error": null,
       "permanent": false,
       "failCount": 0
@@ -81,7 +81,7 @@
       "url": "https://qu.ax/uanw.json",
       "ok": true,
       "status": 200,
-      "ms": 1719,
+      "ms": 956,
       "error": null,
       "permanent": false,
       "failCount": 0
@@ -91,7 +91,7 @@
       "url": "https://gitlab.com/lzc1021lzc/hjfggzs.hjys/-/raw/main/hjys.free.json",
       "ok": true,
       "status": 206,
-      "ms": 1673,
+      "ms": 1202,
       "error": null,
       "permanent": false,
       "failCount": 0
@@ -101,7 +101,7 @@
       "url": "http://home.jundie.top:81/top98.json",
       "ok": true,
       "status": 206,
-      "ms": 1645,
+      "ms": 1646,
       "error": null,
       "permanent": false,
       "failCount": 0
@@ -111,7 +111,7 @@
       "url": "https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/lemj.json",
       "ok": true,
       "status": 206,
-      "ms": 61,
+      "ms": 74,
       "error": null,
       "permanent": false,
       "failCount": 0
@@ -121,7 +121,7 @@
       "url": "https://龙伊.top",
       "ok": true,
       "status": 206,
-      "ms": 973,
+      "ms": 1433,
       "error": null,
       "permanent": false,
       "failCount": 0
@@ -131,7 +131,7 @@
       "url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
       "ok": true,
       "status": 206,
-      "ms": 72,
+      "ms": 55,
       "error": null,
       "permanent": false,
       "failCount": 0
@@ -141,7 +141,7 @@
       "url": "http://zhangqun1818.serv00.net/zq/api.json",
       "ok": true,
       "status": 206,
-      "ms": 624,
+      "ms": 622,
       "error": null,
       "permanent": false,
       "failCount": 0
@@ -151,17 +151,7 @@
       "url": "https://ztha.top/TVBox/thdjk.json",
       "ok": true,
       "status": 206,
-      "ms": 1160,
-      "error": null,
-      "permanent": false,
-      "failCount": 0
-    },
-    {
-      "name": "小虎斑",
-      "url": "http://hb.小虎斑.site:25252/仅供测试",
-      "ok": true,
-      "status": 200,
-      "ms": 5999,
+      "ms": 1107,
       "error": null,
       "permanent": false,
       "failCount": 0
@@ -171,7 +161,17 @@
       "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json",
       "ok": true,
       "status": 206,
-      "ms": 1021,
+      "ms": 672,
+      "error": null,
+      "permanent": false,
+      "failCount": 0
+    },
+    {
+      "name": "小马",
+      "url": "http://szyyds.cn/tv/x.json",
+      "ok": true,
+      "status": 206,
+      "ms": 2227,
       "error": null,
       "permanent": false,
       "failCount": 0
@@ -181,7 +181,7 @@
       "url": "https://raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
       "ok": true,
       "status": 206,
-      "ms": 73,
+      "ms": 65,
       "error": null,
       "permanent": false,
       "failCount": 0
@@ -191,7 +191,7 @@
       "url": "https://raw.githubusercontent.com/guot55/yg/main/max.json",
       "ok": true,
       "status": 206,
-      "ms": 77,
+      "ms": 70,
       "error": null,
       "permanent": false,
       "failCount": 0
@@ -201,7 +201,7 @@
       "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
       "ok": true,
       "status": 206,
-      "ms": 37,
+      "ms": 82,
       "error": null,
       "permanent": false,
       "failCount": 0
@@ -211,7 +211,7 @@
       "url": "https://clun.top/box.json",
       "ok": true,
       "status": 200,
-      "ms": 732,
+      "ms": 886,
       "error": null,
       "permanent": false,
       "failCount": 0
@@ -221,7 +221,7 @@
       "url": "https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json",
       "ok": true,
       "status": 206,
-      "ms": 175,
+      "ms": 114,
       "error": null,
       "permanent": false,
       "failCount": 0
@@ -231,7 +231,7 @@
       "url": "https://jiekou.netlify.app/svip.json",
       "ok": true,
       "status": 206,
-      "ms": 227,
+      "ms": 206,
       "error": null,
       "permanent": false,
       "failCount": 0
@@ -241,7 +241,7 @@
       "url": "https://chuanshuo.77blog.cn/tv.json",
       "ok": false,
       "status": 0,
-      "ms": 1048,
+      "ms": 3247,
       "error": "fetch failed",
       "permanent": false,
       "failCount": 0
@@ -251,27 +251,27 @@
       "url": "https://d.kstore.dev/download/8975/刺刺专用音乐接口.json",
       "ok": false,
       "status": 404,
-      "ms": 1377,
+      "ms": 1574,
       "error": "HTTP 404",
       "permanent": true,
-      "failCount": 33
+      "failCount": 34
     },
     {
       "name": "道长",
       "url": "https://gitlab.com/duomv/dzhipy/-/raw/main/index.json",
       "ok": false,
       "status": 404,
-      "ms": 1577,
+      "ms": 1266,
       "error": "HTTP 404",
       "permanent": true,
-      "failCount": 55
+      "failCount": 56
     },
     {
       "name": "毒盒",
       "url": "https://xn--8owq8u.com/tv/",
       "ok": false,
       "status": 0,
-      "ms": 1385,
+      "ms": 1073,
       "error": "fetch failed",
       "permanent": false,
       "failCount": 0
@@ -281,7 +281,7 @@
       "url": "http://74.120.175.78/JK/XYQTVBox/dj.json",
       "ok": false,
       "status": 0,
-      "ms": 10285,
+      "ms": 10277,
       "error": "fetch failed",
       "permanent": false,
       "failCount": 0
@@ -291,17 +291,17 @@
       "url": "https://raw.githubusercontent.com/leevi0709/one/main/jsm.json",
       "ok": false,
       "status": 404,
-      "ms": 28,
+      "ms": 51,
       "error": "HTTP 404",
       "permanent": true,
-      "failCount": 55
+      "failCount": 56
     },
     {
       "name": "肥猫",
       "url": "http://肥猫.com",
       "ok": false,
       "status": 0,
-      "ms": 11353,
+      "ms": 11407,
       "error": "fetch failed",
       "permanent": false,
       "failCount": 0
@@ -311,27 +311,27 @@
       "url": "http://fmys.top/fmys.json",
       "ok": false,
       "status": 404,
-      "ms": 3481,
+      "ms": 2972,
       "error": "HTTP 404",
       "permanent": true,
-      "failCount": 55
+      "failCount": 56
     },
     {
       "name": "各种网盘",
       "url": "https://raw.githubusercontent.com/PizazzGY/TVBox/main/api.json",
       "ok": false,
       "status": 404,
-      "ms": 33,
+      "ms": 29,
       "error": "HTTP 404",
       "permanent": true,
-      "failCount": 55
+      "failCount": 56
     },
     {
       "name": "公子",
       "url": "http://xn--b9w.l5.ca/",
       "ok": false,
       "status": 0,
-      "ms": 10106,
+      "ms": 316,
       "error": "fetch failed",
       "permanent": false,
       "failCount": 0
@@ -341,7 +341,7 @@
       "url": "https://乐哥.xyz/dj.json",
       "ok": false,
       "status": 0,
-      "ms": 52,
+      "ms": 38,
       "error": "fetch failed",
       "permanent": false,
       "failCount": 0
@@ -351,7 +351,7 @@
       "url": "https://gitee.com/lukei7/lib/raw/Luck/%E8%87%AA%E5%BB%BA.json",
       "ok": false,
       "status": 423,
-      "ms": 3408,
+      "ms": 4583,
       "error": "HTTP 423",
       "permanent": false,
       "failCount": 0
@@ -361,7 +361,7 @@
       "url": "http://tv.laohu.cool/tvbox.json",
       "ok": false,
       "status": 0,
-      "ms": 802,
+      "ms": 792,
       "error": "fetch failed",
       "permanent": false,
       "failCount": 0
@@ -371,7 +371,7 @@
       "url": "https://乐哥.xyz/TV/Zy.json",
       "ok": false,
       "status": 0,
-      "ms": 908,
+      "ms": 996,
       "error": "fetch failed",
       "permanent": false,
       "failCount": 0
@@ -381,7 +381,7 @@
       "url": "https://git.acwing.com/999/tvbox/-/raw/main/%E5%BD%B1%E8%A7%86.json",
       "ok": false,
       "status": 403,
-      "ms": 808,
+      "ms": 823,
       "error": "HTTP 403",
       "permanent": false,
       "failCount": 0
@@ -391,17 +391,17 @@
       "url": "https://bitbucket.org/xduo/duoapi/raw/master/xpg.json",
       "ok": false,
       "status": 404,
-      "ms": 454,
+      "ms": 371,
       "error": "HTTP 404",
       "permanent": true,
-      "failCount": 55
+      "failCount": 56
     },
     {
       "name": "欧歌",
       "url": "https://欧歌.v.nxog.top/m/",
       "ok": false,
       "status": 0,
-      "ms": 1477,
+      "ms": 1501,
       "error": "fetch failed",
       "permanent": false,
       "failCount": 0
@@ -411,7 +411,7 @@
       "url": "https://xn--biib-rp5imh.v.nxog.top/apitv.php",
       "ok": false,
       "status": 0,
-      "ms": 553,
+      "ms": 513,
       "error": "fetch failed",
       "permanent": false,
       "failCount": 0
@@ -421,7 +421,7 @@
       "url": "https://gitee.com/yiwu369/6758/raw/master/%E9%9D%92%E9%BE%99/1.json",
       "ok": false,
       "status": 423,
-      "ms": 2683,
+      "ms": 6114,
       "error": "HTTP 423",
       "permanent": false,
       "failCount": 0
@@ -431,17 +431,17 @@
       "url": "https://raw.githubusercontent.com/yuanwangokk-1/TV-BOX/refs/heads/main/drpys/jsm.json",
       "ok": false,
       "status": 404,
-      "ms": 30,
+      "ms": 29,
       "error": "HTTP 404",
       "permanent": true,
-      "failCount": 55
+      "failCount": 56
     },
     {
       "name": "听书",
       "url": "https://乐哥.xyz/Ting/Tshu.json",
       "ok": false,
       "status": 0,
-      "ms": 43,
+      "ms": 66,
       "error": "fetch failed",
       "permanent": false,
       "failCount": 0
@@ -451,18 +451,18 @@
       "url": "https://9877.kstore.space/AnotherD/api.json",
       "ok": false,
       "status": 404,
-      "ms": 1325,
+      "ms": 1340,
       "error": "HTTP 404",
       "permanent": true,
-      "failCount": 33
+      "failCount": 34
     },
     {
-      "name": "小马",
-      "url": "http://szyyds.cn/tv/x.json",
+      "name": "小虎斑",
+      "url": "http://hb.小虎斑.site:25252/仅供测试",
       "ok": false,
       "status": 0,
-      "ms": 1758,
-      "error": "fetch failed",
+      "ms": 15001,
+      "error": "timeout",
       "permanent": false,
       "failCount": 0
     },
@@ -471,7 +471,7 @@
       "url": "http://miqk.cc/小米/DEMO.json",
       "ok": false,
       "status": 0,
-      "ms": 10035,
+      "ms": 10025,
       "error": "fetch failed",
       "permanent": false,
       "failCount": 0
@@ -481,7 +481,7 @@
       "url": "https://6492.kstore.space/xnf/xnf.json",
       "ok": false,
       "status": 401,
-      "ms": 1073,
+      "ms": 916,
       "error": "HTTP 401",
       "permanent": false,
       "failCount": 0
@@ -491,7 +491,7 @@
       "url": "https://fmbox.cc",
       "ok": false,
       "status": 403,
-      "ms": 689,
+      "ms": 155,
       "error": "HTTP 403",
       "permanent": false,
       "failCount": 0
@@ -501,7 +501,7 @@
       "url": "https://cnb.cool/fish2018/zx/-/git/raw/master/FongMi.json",
       "ok": false,
       "status": 403,
-      "ms": 642,
+      "ms": 870,
       "error": "HTTP 403",
       "permanent": false,
       "failCount": 0
@@ -511,7 +511,7 @@
       "url": "http://2883.kstore.space/nzk/nzk0722.json",
       "ok": false,
       "status": 401,
-      "ms": 880,
+      "ms": 1081,
       "error": "HTTP 401",
       "permanent": false,
       "failCount": 0
@@ -521,7 +521,7 @@
       "url": "http://ok321.top/ok",
       "ok": false,
       "status": 0,
-      "ms": 677,
+      "ms": 671,
       "error": "fetch failed",
       "permanent": false,
       "failCount": 0
@@ -531,7 +531,7 @@
       "url": "https://cnb.cool/fish2018/pg/-/git/raw/master/jsm.json",
       "ok": false,
       "status": 403,
-      "ms": 740,
+      "ms": 969,
       "error": "HTTP 403",
       "permanent": false,
       "failCount": 0
