@@ -179,13 +179,6 @@
       "ext": {}
     },
     {
-      "key": "py_juok3",
-      "name": "剧OK[py]",
-      "type": 3,
-      "api": "./py/juok3.py",
-      "ext": {}
-    },
-    {
       "key": "1",
       "name": "--- 1 ---"
     },
@@ -1523,5 +1516,5 @@
   "disabled_wallpaper": "./img/0.jpg",
   "wallpaper": "./img/0.jpg",
   "logo": "./img/pg.gif",
-  "spider": "https://tvbox.kyovpn.dpdns.org/output/jar/a6b79fd08215398dc52f94fa4b91d607.jar;md5;a6b79fd08215398dc52f94fa4b91d607"
+  "spider": "https://tvbox.kyovpn.dpdns.org/output/jar/bd38d8a620cfba5e14271bc2186111b5.jar;md5;bd38d8a620cfba5e14271bc2186111b5"
 }
